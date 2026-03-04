@@ -1,5 +1,5 @@
 ## Remote Desktop (RDP) Protocol Client
-- Custom RDP client built for Audix Technologies.
+- Custom RDP client with session recording.
 
 ## Build Instructions
 - Built using Visual Studio 18 (2026) Insiders - Retarget solution if necessary.
