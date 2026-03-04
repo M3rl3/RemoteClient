@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+  </Configurations>
+  <Project Path="RemoteClient/RemoteClient.vcxproj" Id="eb035b0f-8f8d-4f03-bba8-a9ad22fa88dc" />
+  <Project Path="RemoteClient_Headless/RemoteClient_Headless.vcxproj" Id="6c0ee7b9-cafb-4313-93d8-e3a5148a2a05" />
+</Solution>
